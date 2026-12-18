@@ -1,0 +1,109 @@
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 78px; }
+
+body {
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+  color: #303b32;
+  background: #fff;
+}
+
+h1, h2, h3, .navbar-brand, .footer-brand {
+  font-family: "Playfair Display", serif;
+}
+
+.navbar {
+  background: rgba(255,255,255,0.97);
+  box-shadow: 0 2px 18px rgba(0,0,0,0.07);
+  padding: 14px 0;
+}
+
+.navbar-brand, .footer-brand {
+  color: #294536;
+  font-size: 1.45rem;
+  font-weight: 700;
+}
+
+.navbar-brand span, .footer-brand span { color: #b58b55; }
+.nav-link { color: #34463a; font-weight: 600; margin-left: 12px; }
+.nav-link:hover { color: #ad8250; }
+.nav-contact { color: #fff !important; background: #355641; border-radius: 30px; padding: 9px 20px !important; }
+
+.carousel-item { height: 690px; position: relative; }
+.carousel-item img { height: 100%; width: 100%; object-fit: cover; filter: brightness(0.58); }
+.carousel-caption { bottom: 20%; }
+.carousel-caption h1, .carousel-caption h2 { font-size: clamp(2.4rem, 5vw, 4.7rem); font-weight: 600; margin-bottom: 18px; }
+.caption-text { font-size: 1.15rem; }
+.eyebrow { color: #d7bd91; text-transform: uppercase; letter-spacing: 3px; font-size: .78rem; font-weight: 700; }
+.dark-eyebrow { color: #a77c49; }
+.btn-poiana { background: #355641; color: white; border: 1px solid #355641; border-radius: 30px; padding: 12px 25px; }
+.btn-poiana:hover { background: #243d2d; color: white; }
+
+.section-padding { padding: 95px 0; }
+.section-soft { background: #f5f6f1; }
+.section-title { color: #294536; font-size: clamp(2rem, 3vw, 2.8rem); margin-bottom: 20px; }
+.section-text { color: #68736a; line-height: 1.8; max-width: 650px; }
+.rounded-main { width: 100%; height: 440px; object-fit: cover; border-radius: 8px; }
+.about-image { box-shadow: 22px 22px 0 #e8ede5; }
+.small-feature { display: flex; align-items: center; gap: 10px; color: #405747; font-weight: 600; }
+.small-feature i { color: #b58b55; font-size: 1.35rem; }
+
+.section-heading { margin-bottom: 42px; }
+.room-card { border: 0; border-radius: 8px; overflow: hidden; box-shadow: 0 8px 25px rgba(35,55,40,.08); transition: transform .2s; }
+.room-card:hover { transform: translateY(-5px); }
+.room-card img { height: 205px; object-fit: cover; }
+.room-card .card-body { padding: 22px; }
+.card-title { color: #294536; font-size: 1.35rem; }
+.card-text { color: #727c73; min-height: 70px; line-height: 1.6; }
+.room-price { color: #a77c49; font-weight: 700; font-size: 1.1rem; margin-bottom: 0; }
+.room-price span { color: #7d877e; font-size: .85rem; font-weight: 400; }
+.price-note { color: #818a80; font-size: .85rem; }
+
+.wellness-image { height: 420px; }
+.wellness-list { margin-top: 25px; }
+.wellness-list > div { display: flex; gap: 16px; margin-bottom: 18px; }
+.wellness-list i { color: #b58b55; font-size: 1.7rem; }
+.wellness-list h3 { color: #294536; font-size: 1.15rem; margin-bottom: 4px; }
+.wellness-list p { color: #727c73; margin: 0; }
+.wellness-small { width: 100%; height: 220px; object-fit: cover; border-radius: 7px; }
+
+.gallery-grid img { width: 100%; height: 230px; object-fit: cover; border-radius: 7px; transition: transform .2s; }
+.gallery-grid img:hover { transform: scale(1.02); }
+
+.contact-section { background: #294536; }
+.contact-section .section-title { color: #fff; }
+.contact-copy { color: #d0d9d0; line-height: 1.8; }
+.contact-details { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; }
+.contact-details > div { display: flex; align-items: center; gap: 15px; color: #e4e9e3; line-height: 1.7; }
+.contact-details i { color: #d7bd91; font-size: 1.7rem; }
+.contact-note { color: #b8c5b9; font-size: .8rem; margin-top: 25px; }
+
+.footer { background: #1d3024; color: #c5d0c6; padding: 35px 0; }
+.footer-brand { color: #fff; text-decoration: none; display: inline-block; margin-bottom: 7px; }
+.social-links { display: flex; justify-content: flex-end; gap: 17px; margin-bottom: 12px; }
+.social-links a { color: #e2d0b1; font-size: 1.35rem; }
+.social-links a:hover { color: #fff; }
+.copyright { font-size: .8rem; color: #aab9ac; }
+
+@media (max-width: 991px) {
+  .navbar-collapse { padding-top: 15px; }
+  .nav-link { margin: 5px 0; }
+  .nav-contact { display: inline-block; }
+  .carousel-item { height: 570px; }
+  .carousel-caption { bottom: 17%; }
+}
+
+@media (max-width: 575px) {
+  .section-padding { padding: 65px 0; }
+  .carousel-item { height: 520px; }
+  .carousel-caption { left: 12%; right: 12%; bottom: 16%; }
+  .carousel-caption h1, .carousel-caption h2 { font-size: 2.25rem; }
+  .caption-text { font-size: .95rem; }
+  .rounded-main, .wellness-image { height: 300px; }
+  .wellness-small { height: 170px; }
+  .gallery-grid img { height: 155px; }
+  .contact-details { grid-template-columns: 1fr; }
+  .social-links { justify-content: flex-start; margin-top: 18px; }
+  .footer .text-md-end { text-align: left !important; }
+}
